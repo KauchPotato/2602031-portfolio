@@ -1,0 +1,1 @@
+In todays lab I have learned how to create a repository, write up a webpage and deploy it to GitHub using GitHub pages.
